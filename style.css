@@ -234,4 +234,81 @@
           margin: 20px;
         
         }
+        style
+
+        .footer {
+    background: #ffffff;
+    color: white;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.footer-columns .col h3 {
+    display: grid;           /* Define o container como grid */
+      display: grid;           /* Define o container como grid */
+      justify-items: center;   /* Centraliza os itens horizontalmente */
+  color: #4c544c;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-columns ul {
+  
+    list-style: none;
+    padding: 0px;
+}
+
+.footer-columns ul li {
+    margin: 10px 0;
+}
+
+.footer-columns a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-textbox {
+ 
+    background: rgb(54, 54, 54);
+    padding: 120px;
+    width: 75%;                /* deixa do tamanho correto */
+    margin: 0 auto 0px auto;  /* CENTRALIZA certinho */
+    border-radius: 0px;
+    font-size: 14px;
+    line-height: 1.4rem;
+    display: block;            /* garante alinhamento */
+    text-align: left;          /* igual ao do Figma */
+    color: #ffffff;
+}
+
+
+.footer-social {
+  color: #ffffff;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+}
+
+.footer-links {
+    color: #ffffff;
+  text-align: center;
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 15px;
+}
     
